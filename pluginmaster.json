@@ -1,9 +1,9 @@
 [
   {
     "Author": "Skieden",
-    "Name": "Death Roll",
-    "InternalName": "DeathRoll",
-    "AssemblyVersion": "1.6.2.0",
+    "Name": "Shi Death Roll",
+    "InternalName": "ShiDeathRoll",
+    "AssemblyVersion": "1.6.3.0",
     "Description": "Death Roll, tournaments, Sixfold Requiem, High Noon Roulette and traditional 90-ball Bingo with private tickets, automatic marking and verified player claims.",
     "Punchline": "Death Roll, High Noon Roulette and traditional English Bingo.",
     "ApplicableVersion": "any",
@@ -25,6 +25,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Skieden/DeathRoll/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skieden/DeathRoll/main/latest.zip",
     "IsHide": false,
-    "LastUpdate": 1796348739
+    "LastUpdate": 1796405099
   }
 ]
